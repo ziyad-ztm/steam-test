@@ -1,0 +1,7300 @@
+{
+  "cacheVersion": 1,
+  "protocolVersion": 1,
+  "pluginVersion": "0.1.0",
+  "fileKey": "hbHeq76z6wYS9W9fmy4Ha7",
+  "fileName": "Steam Redesign (Community)",
+  "syncedAt": "2026-12-08T18:00:08.276Z",
+  "screens": [
+    {
+      "nodeId": "375:5665",
+      "slug": "download",
+      "name": "download",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1080
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "757:10050",
+          "to": "379:8205",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:10019",
+          "to": "757:10006",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:9673",
+          "to": "375:4454",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:10022",
+          "to": "757:10006",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:9745",
+          "to": "375:4454",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:10025",
+          "to": "757:10006",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:9901",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:10028",
+          "to": "757:10006",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:9905",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:10031",
+          "to": "757:10006",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:9909",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:10034",
+          "to": "757:10006",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:9568",
+          "to": "375:4454",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:9563",
+          "to": "379:8205",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "379:8597",
+          "to": "379:8205",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "757:10055",
+          "to": "757:10006",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I375:5871;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:5871;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:5871;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:5871;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:5871;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:5871;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:5871;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:5871;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:5871;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:5871;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:5871;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "123282fdff683344",
+      "hash": "c1304d31de7cc25b"
+    },
+    {
+      "nodeId": "435:7035",
+      "slug": "profile",
+      "name": "profile",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2156
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "460:15376",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "460:15376",
+          "to": "476:6952",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12473;461:24747",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12473;457:12445",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12473;457:12448",
+          "to": "300:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12473;457:12454",
+          "to": "457:12553",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "461:25308",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "460:16078",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "460:16113",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "460:16131",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "460:16140",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I435:7237;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I435:7237;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I435:7237;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I435:7237;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I435:7237;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I435:7237;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I435:7237;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I435:7237;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I435:7237;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I435:7237;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I435:7237;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "5f271f4f4adb84bb",
+      "hash": "37cf7c2df796287e"
+    },
+    {
+      "nodeId": "455:9708",
+      "slug": "games",
+      "name": "games",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2156
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "461:25128",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "461:25128",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "461:25129",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "461:25129",
+          "to": "476:6952",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12173;302:1484",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12173;302:1485",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I457:12173;302:1486",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I457:12173;302:1487",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8471",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8473",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8474",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8475",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8476",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8477",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8479",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8480",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I460:16190;461:24747",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I460:16190;457:12445",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I460:16190;457:12448",
+          "to": "300:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I460:16190;457:12454",
+          "to": "457:12553",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "723:33624",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "723:33629",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "723:33638",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "723:33647",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "723:33656",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I455:9911;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I455:9911;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I455:9911;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I455:9911;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I455:9911;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I455:9911;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I455:9911;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I455:9911;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I455:9911;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I455:9911;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I455:9911;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "95c3ddde6e9cba11",
+      "hash": "b72834af9010a19f"
+    },
+    {
+      "nodeId": "457:12553",
+      "slug": "screenshots",
+      "name": "screenshots",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2360
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "461:25100",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "461:25100",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "461:25113",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "461:25113",
+          "to": "476:6952",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "457:14215",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "457:13111",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "457:13112",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "457:13115",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "457:13116",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "457:13117",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "457:13118",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I460:16274;461:24747",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I460:16274;457:12445",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I460:16274;457:12448",
+          "to": "300:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I460:16274;457:12454",
+          "to": "457:12553",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "723:33667",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "723:33672",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "723:33681",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "723:33690",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "723:33699",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12729;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12729;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12729;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12729;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12729;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12729;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12729;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12729;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12729;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12729;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I457:12729;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "fd537b0e20e562e8",
+      "hash": "8e2c18169598e8dd"
+    },
+    {
+      "nodeId": "475:6189",
+      "slug": "settings",
+      "name": "settings",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "475:6587",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "475:6603",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6606",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6608",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6610",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6610",
+          "to": "477:7327",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "475:6630",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6657",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6659",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6632",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6634",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6636",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6638",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6640",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6642",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6655",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6661",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6645",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6647",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6649",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6651",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "475:6653",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7739",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7739",
+          "to": "476:6952",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "477:7740",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7740",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "477:7757",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7758",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7769",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7770",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7771",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7785",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7797",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7798",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I475:6279;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I475:6279;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I475:6279;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I475:6279;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I475:6279;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I475:6279;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I475:6279;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I475:6279;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I475:6279;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I475:6279;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I475:6279;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "cef92ed44110ce5e",
+      "hash": "6dd6a7099481f869"
+    },
+    {
+      "nodeId": "476:6952",
+      "slug": "profile-settings",
+      "name": "profile settings",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "476:6959",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "476:6960",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "476:6961",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "476:6962",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "476:6963",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "476:6964",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "476:6965",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "476:6966",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "476:6968",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "476:6968",
+          "to": "477:7327",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "476:6969",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "476:6969",
+          "to": "317:1001",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "477:7324",
+          "to": "477:7319",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "477:7223",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7223",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "477:7272",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7274",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I476:7068;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I476:7068;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I476:7068;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I476:7068;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I476:7068;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I476:7068;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I476:7068;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I476:7068;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I476:7068;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I476:7068;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I476:7068;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "3973bec219723ff1",
+      "hash": "f3e06b57c47ed65b"
+    },
+    {
+      "nodeId": "477:7327",
+      "slug": "privacy-settings",
+      "name": "privacy settings",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "477:7334",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7334",
+          "to": "475:6189",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "477:7335",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7336",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7337",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7338",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "477:7339",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7340",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7341",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7343",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7344",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7345",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7346",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7347",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7348",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7349",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7350",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7352",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7353",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7354",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7355",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "477:7356",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I477:7443;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I477:7443;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I477:7443;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I477:7443;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I477:7443;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I477:7443;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I477:7443;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I477:7443;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I477:7443;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I477:7443;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I477:7443;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "2d2181063de2eb9a",
+      "hash": "794ec22c63088535"
+    },
+    {
+      "nodeId": "487:5076",
+      "slug": "community-home",
+      "name": "community home",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "489:5333",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "489:5336",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "489:5334",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "489:5335",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "489:5338",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "489:5337",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "489:5339",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "494:5451",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "489:5340",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "489:5392",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "489:5393",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "494:5531",
+          "to": "495:6863",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I487:5194;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I487:5194;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I487:5194;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I487:5194;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I487:5194;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I487:5194;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I487:5194;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I487:5194;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I487:5194;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I487:5194;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I487:5194;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "489:5268",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "489:5269",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "489:5269",
+          "to": "495:5839",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "489:5270",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "489:5270",
+          "to": "509:10969",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "489:5271",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "489:5271",
+          "to": "532:6677",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "489:5272",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        }
+      ],
+      "render": "0332640bb35c9bbd",
+      "hash": "8104af4d18677771"
+    },
+    {
+      "nodeId": "495:5839",
+      "slug": "discussions",
+      "name": "discussions",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "495:6263",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:6263",
+          "to": "503:7385",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "495:6265",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:6265",
+          "to": "505:9758",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "495:6267",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:6364",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:6366",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:6064",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:6064",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "495:6065",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "495:6066",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:6066",
+          "to": "509:10969",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "495:6067",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:6067",
+          "to": "532:6677",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "495:6068",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I495:6060;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:6060;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:6060;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:6060;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:6060;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:6060;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:6060;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:6060;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:6060;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:6060;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:6060;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "bf35a668d980c4be",
+      "hash": "211040ec83869f86"
+    },
+    {
+      "nodeId": "495:6863",
+      "slug": "game-community-hub",
+      "name": "game community hub",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "801:10645",
+          "to": "411:2833",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10656",
+          "to": "505:8934",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10677",
+          "to": "512:11944",
+          "trigger": "ON_DRAG"
+        },
+        {
+          "from": "I801:10742;426:4352",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:7088",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:7088",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "495:7089",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:7089",
+          "to": "495:5839",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "495:7090",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:7090",
+          "to": "509:10969",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "495:7091",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "495:7091",
+          "to": "532:6677",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "495:7092",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I495:7084;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:7084;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:7084;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:7084;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:7084;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:7084;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:7084;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:7084;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:7084;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:7084;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I495:7084;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "78fa89eeb7cbec5a",
+      "hash": "cf37bdc6faf214be"
+    },
+    {
+      "nodeId": "503:7385",
+      "slug": "forum",
+      "name": "forum",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1631
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "503:7774",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "503:7822",
+          "to": "504:7960",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "505:9340",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9342",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9343",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9344",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9345",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9346",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9348",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9349",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8289",
+          "to": "495:5839",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "503:7458",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "503:7458",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "503:7459",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "503:7460",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "503:7460",
+          "to": "509:10969",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "503:7461",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "503:7461",
+          "to": "532:6677",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "503:7462",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I799:9350;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9350;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9350;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9350;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9350;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9350;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9350;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9350;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9350;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9350;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9350;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "bac8a9d644cf6a0e",
+      "hash": "dfad1c23719e1060"
+    },
+    {
+      "nodeId": "504:7960",
+      "slug": "discussion",
+      "name": "discussion",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "504:7998",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "504:8134",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "504:8136",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "504:8137",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "504:8138",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "504:8139",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "504:8140",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "504:8142",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "504:8143",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8627",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8629",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8630",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8631",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8632",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8633",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8635",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8636",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:8294",
+          "to": "503:7385",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "504:8147",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "504:8147",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "504:8148",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "504:8149",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "504:8149",
+          "to": "509:10969",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "504:8150",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "504:8150",
+          "to": "532:6677",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "504:8151",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I799:9426;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9426;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9426;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9426;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9426;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9426;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9426;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9426;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9426;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9426;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9426;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "4b829f9972a88729",
+      "hash": "ded2b0b73d319838"
+    },
+    {
+      "nodeId": "505:8934",
+      "slug": "game-community-hub-discussions",
+      "name": "game community hub discussions",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "512:13276",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13277",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13278",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13278",
+          "to": "411:2833",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13281",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13281",
+          "to": "495:6863",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13282",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13282",
+          "to": "505:8934",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13283",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13284",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13285",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13285",
+          "to": "512:11944",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13286",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13287",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13288",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13289",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13290",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:15187",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "517:15188",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:15193",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:15194",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:15195",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9740",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9742",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9743",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9744",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9745",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9746",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9748",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9749",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9126",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9126",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "505:9127",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9127",
+          "to": "495:5839",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "505:9128",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9128",
+          "to": "509:10969",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "505:9129",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9129",
+          "to": "532:6677",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "505:9130",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I505:9122;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I505:9122;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I505:9122;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I505:9122;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I505:9122;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I505:9122;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I505:9122;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I505:9122;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I505:9122;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I505:9122;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I505:9122;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "3d1d0b8527b7338c",
+      "hash": "17b26369c605558e"
+    },
+    {
+      "nodeId": "505:9758",
+      "slug": "game-forum",
+      "name": "game forum",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "505:9762",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:10158",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:10160",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:10161",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:10162",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:10163",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:10254",
+          "to": "505:8934",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "505:10492",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:10570",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:10576",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9934",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9936",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9937",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9938",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9939",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9940",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9942",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9943",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9944",
+          "to": "495:5839",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "505:9948",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9948",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "505:9949",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "505:9950",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9950",
+          "to": "509:10969",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "505:9951",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "505:9951",
+          "to": "532:6677",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "505:9952",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I799:9502;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9502;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9502;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9502;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9502;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9502;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9502;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9502;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9502;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9502;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9502;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "a390c282bc0788eb",
+      "hash": "f0f9268cc54b90a2"
+    },
+    {
+      "nodeId": "509:10969",
+      "slug": "workshop",
+      "name": "workshop",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "509:10992",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "509:10993",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:10994",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:10995",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:10996",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11382",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11383",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11384",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11385",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11386",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "520:15645",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "520:15646",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "520:15647",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "520:15648",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "520:15649",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "520:15656",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "520:15657",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "520:15658",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "520:15659",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "520:15660",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:10998",
+          "to": "512:11944",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "509:11009",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:11675",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11207",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11209",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11210",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11211",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11212",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11213",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11215",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11216",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:11935",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11221",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11221",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "509:11222",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11222",
+          "to": "495:5839",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "509:11223",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "509:11224",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "509:11224",
+          "to": "532:6677",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "509:11225",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I799:9578;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9578;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9578;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9578;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9578;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9578;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9578;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9578;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9578;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9578;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9578;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "d468900d04e632fc",
+      "hash": "4cbb03675b2f284f"
+    },
+    {
+      "nodeId": "512:11944",
+      "slug": "game-community-hub-workshop",
+      "name": "game community hub workshop",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "512:11953",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:11954",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:11955",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:11955",
+          "to": "411:2833",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13210",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13210",
+          "to": "495:6863",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13211",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13211",
+          "to": "505:8934",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13212",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13213",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13214",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13215",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13216",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13217",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13218",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13219",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13628",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13630",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13684",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13629",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13631",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13632",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13633",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13634",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13635",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12967",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13506",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12968",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12969",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12970",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12971",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:13557",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:13558",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12024",
+          "to": "517:14057",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "517:13747",
+          "to": "280:353",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I517:13741;426:4352",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:13845",
+          "to": "280:353",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I517:13846;426:4352",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:13911",
+          "to": "280:353",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I517:13912;426:4352",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:13977",
+          "to": "280:353",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I517:13978;426:4352",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:14043",
+          "to": "280:353",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I517:14044;426:4352",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12159",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12161",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12162",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12163",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12164",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12165",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12167",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12168",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12173",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12173",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:12174",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12174",
+          "to": "495:5839",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:12175",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12175",
+          "to": "509:10969",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:12176",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "512:12176",
+          "to": "532:6677",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "512:12177",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I512:12169;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I512:12169;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I512:12169;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I512:12169;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I512:12169;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I512:12169;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I512:12169;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I512:12169;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I512:12169;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I512:12169;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I512:12169;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "8b7cf103dc6bb8bf",
+      "hash": "b1eabe85cbc8e1df"
+    },
+    {
+      "nodeId": "517:14057",
+      "slug": "game-community-hub-workshop-2",
+      "name": "game community hub workshop 2",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2336
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "517:14065",
+          "to": "512:11944",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "520:15593",
+          "to": "280:353",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:14069",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:14069",
+          "to": "512:11944",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "517:14072",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "517:14073",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:14074",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:14075",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I517:14810;426:4360",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "519:15540",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "519:15567",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "519:15573",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "519:15579",
+          "to": "455:9708",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "517:14427",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:14427",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "517:14428",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:14428",
+          "to": "495:5839",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "517:14429",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:14429",
+          "to": "509:10969",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "517:14430",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "517:14430",
+          "to": "532:6677",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "517:14431",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I517:14442;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I517:14442;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I517:14442;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I517:14442;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I517:14442;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I517:14442;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I517:14442;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I517:14442;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I517:14442;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I517:14442;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I517:14442;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "563d4c83d5662d6a",
+      "hash": "362614b7729c8634"
+    },
+    {
+      "nodeId": "532:6677",
+      "slug": "market",
+      "name": "market",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2898
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "532:6700",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "532:6701",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6702",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6703",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6704",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6706",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6707",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6708",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6709",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6710",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "534:7444",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "534:7445",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "534:7446",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "534:7447",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "534:7448",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "534:7632",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "534:7637",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "534:7642",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "534:7643",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7120",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "532:7121",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7122",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7123",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7124",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7126",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7127",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7128",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7129",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7130",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7168",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7169",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7170",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7171",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7172",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7292",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "532:7353",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7293",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7294",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7295",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7296",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7297",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7134",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7136",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7137",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7138",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7139",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7140",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7142",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7143",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6906",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:7363",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6910",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6910",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "532:6911",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6911",
+          "to": "495:5839",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "532:6912",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "532:6912",
+          "to": "509:10969",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "532:6913",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "532:6914",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I799:9654;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9654;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9654;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9654;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9654;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9654;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9654;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9654;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9654;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9654;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I799:9654;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "edeec9b00dc51676",
+      "hash": "c0bb233479f76ac0"
+    },
+    {
+      "nodeId": "801:10167",
+      "slug": "game-community-hub-2",
+      "name": "game community hub",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 2096
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "801:10178",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10179",
+          "to": "400:13121",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10180",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10180",
+          "to": "411:2833",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10183",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10183",
+          "to": "801:10167",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10184",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10184",
+          "to": "505:8934",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10185",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10186",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10187",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10187",
+          "to": "512:11944",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10188",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10189",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10190",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10191",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10192",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I801:10209;426:4352",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10227",
+          "to": "296:580",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10228",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10229",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10230",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10379",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10379",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10380",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10380",
+          "to": "495:5839",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10381",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10381",
+          "to": "509:10969",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10382",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "801:10382",
+          "to": "532:6677",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "801:10383",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I801:10394;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I801:10394;333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I801:10394;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I801:10394;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I801:10394;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I801:10394;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I801:10394;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I801:10394;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I801:10394;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I801:10394;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I801:10394;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "6bd59afc41ed3627",
+      "hash": "1229fadd0cdba128"
+    }
+  ],
+  "lint": [
+    {
+      "nodeId": "761:10088",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (70 text layers)"
+    },
+    {
+      "nodeId": "755:9330",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (18 text layers)"
+    },
+    {
+      "nodeId": "379:8585",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I375:5871;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5665",
+      "rule": "no-auto-layout",
+      "message": "\"download\" has no auto-layout"
+    },
+    {
+      "nodeId": "761:10084",
+      "rule": "no-auto-layout",
+      "message": "\"Drag handle\" has no auto-layout"
+    },
+    {
+      "nodeId": "755:9351",
+      "rule": "no-auto-layout",
+      "message": "\"Storage\" has no auto-layout"
+    },
+    {
+      "nodeId": "755:9356",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "761:10126",
+      "rule": "no-auto-layout",
+      "message": "\"Drag handle\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:9687",
+      "rule": "no-auto-layout",
+      "message": "\"Storage\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:9692",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "I757:9673;375:4441",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "761:10133",
+      "rule": "no-auto-layout",
+      "message": "\"Drag handle\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:9758",
+      "rule": "no-auto-layout",
+      "message": "\"Storage\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:9763",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "I757:9745;375:4441",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "761:10140",
+      "rule": "no-auto-layout",
+      "message": "\"Drag handle\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:9919",
+      "rule": "no-auto-layout",
+      "message": "\"Storage\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:9924",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "761:10147",
+      "rule": "no-auto-layout",
+      "message": "\"Drag handle\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:9933",
+      "rule": "no-auto-layout",
+      "message": "\"Storage\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:9938",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "761:10154",
+      "rule": "no-auto-layout",
+      "message": "\"Drag handle\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:9947",
+      "rule": "no-auto-layout",
+      "message": "\"Storage\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:9952",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "379:8584",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "379:8586",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "I757:9568;375:4441",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "I379:8597;757:9503",
+      "rule": "no-auto-layout",
+      "message": "\"Delete\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:5871;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:5871;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:5871;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:5871;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:5871;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "461:25144",
+      "rule": "unstyled-text",
+      "message": "\"60\" has no text style"
+    },
+    {
+      "nodeId": "439:12965",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (10 text layers)"
+    },
+    {
+      "nodeId": "439:12970",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (83 text layers)"
+    },
+    {
+      "nodeId": "457:11861",
+      "rule": "unbound-color",
+      "message": "\"Frame 210\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "439:12962",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "460:15474",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "460:15480",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "460:15507",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "460:15513",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "460:15540",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "460:15546",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "439:13304",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 2\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "461:25312",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I460:15833;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I460:15833;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I435:7237;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "435:7035",
+      "rule": "no-auto-layout",
+      "message": "\"profile\" has no auto-layout"
+    },
+    {
+      "nodeId": "460:15472",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "460:15478",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11303",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "460:15505",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "460:15511",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11320",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "460:15538",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "460:15544",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11337",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "461:25310",
+      "rule": "no-auto-layout",
+      "message": "\"Add circle outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "I435:7237;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I435:7237;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I435:7237;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I435:7237;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I435:7237;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "461:25272",
+      "rule": "unstyled-text",
+      "message": "\"60\" has no text style"
+    },
+    {
+      "nodeId": "I460:15759;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (100 text layers)"
+    },
+    {
+      "nodeId": "461:25122",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (6 text layers)"
+    },
+    {
+      "nodeId": "I460:15759;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I460:15759;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "457:11862",
+      "rule": "unbound-color",
+      "message": "\"Frame 210\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "461:25119",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "770:11203",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "770:11209",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "770:11236",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "770:11242",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "770:11269",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "770:11275",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "464:4578",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "464:4584",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "464:4614",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "464:4620",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "457:11998",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 2\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "723:33628",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I455:9911;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "455:9708",
+      "rule": "no-auto-layout",
+      "message": "\"games\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11201",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11207",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11299",
+      "rule": "no-auto-layout",
+      "message": "\"More horiz\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11211",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11234",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11240",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11296",
+      "rule": "no-auto-layout",
+      "message": "\"More horiz\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11244",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11267",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11273",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11293",
+      "rule": "no-auto-layout",
+      "message": "\"More horiz\" has no auto-layout"
+    },
+    {
+      "nodeId": "770:11277",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "464:4576",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "464:4582",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "464:4585",
+      "rule": "no-auto-layout",
+      "message": "\"More horiz\" has no auto-layout"
+    },
+    {
+      "nodeId": "464:4589",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "464:4612",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "464:4618",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "464:4621",
+      "rule": "no-auto-layout",
+      "message": "\"More horiz\" has no auto-layout"
+    },
+    {
+      "nodeId": "464:4625",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "723:33626",
+      "rule": "no-auto-layout",
+      "message": "\"Add circle outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "I455:9911;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I455:9911;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I455:9911;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I455:9911;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I455:9911;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "461:25285",
+      "rule": "unstyled-text",
+      "message": "\"60\" has no text style"
+    },
+    {
+      "nodeId": "I460:15981;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (87 text layers)"
+    },
+    {
+      "nodeId": "461:25095",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (6 text layers)"
+    },
+    {
+      "nodeId": "I460:15981;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I460:15981;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "457:12583",
+      "rule": "unbound-color",
+      "message": "\"Frame 210\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "461:25092",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "457:13099",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "457:13104",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I457:13151;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "457:12726",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 2\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "723:33671",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I457:12729;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "457:12553",
+      "rule": "no-auto-layout",
+      "message": "\"screenshots\" has no auto-layout"
+    },
+    {
+      "nodeId": "457:13098",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "457:13100",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "457:13103",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "457:13105",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "I457:13151;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "457:12882",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "457:12938",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8743",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8748",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8765",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8770",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8754",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8759",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8776",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8781",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8787",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8792",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "723:33669",
+      "rule": "no-auto-layout",
+      "message": "\"Add circle outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "I457:12729;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I457:12729;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I457:12729;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I457:12729;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I457:12729;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "475:6191",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (16 text layers)"
+    },
+    {
+      "nodeId": "I475:6277;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (75 text layers)"
+    },
+    {
+      "nodeId": "475:6190",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 89\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I475:6277;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I475:6277;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I475:6464;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I475:6279;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "475:6189",
+      "rule": "no-auto-layout",
+      "message": "\"settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "I475:6464;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7720",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7732",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7747",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7754",
+      "rule": "no-auto-layout",
+      "message": "\"Check circle\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7762",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7778",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7792",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "I475:6279;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I475:6279;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I475:6279;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I475:6279;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I475:6279;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "476:6954",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (15 text layers)"
+    },
+    {
+      "nodeId": "I476:6955;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (45 text layers)"
+    },
+    {
+      "nodeId": "476:6953",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 89\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I476:6955;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I476:6955;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I476:7068;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "476:6952",
+      "rule": "no-auto-layout",
+      "message": "\"profile settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "476:7001",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7231",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7241",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7265",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7252",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "476:7047",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "I476:7068;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I476:7068;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I476:7068;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I476:7068;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I476:7068;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7329",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (14 text layers)"
+    },
+    {
+      "nodeId": "I477:7330;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (66 text layers)"
+    },
+    {
+      "nodeId": "477:7328",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 89\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I477:7330;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I477:7330;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I477:7333;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I477:7443;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "477:7327",
+      "rule": "no-auto-layout",
+      "message": "\"privacy settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "I477:7333;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7816",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7828",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7840",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7852",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7864",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7876",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7888",
+      "rule": "no-auto-layout",
+      "message": "\"Info outline\" has no auto-layout"
+    },
+    {
+      "nodeId": "I477:7443;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I477:7443;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I477:7443;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I477:7443;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I477:7443;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I487:5079;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (75 text layers)"
+    },
+    {
+      "nodeId": "487:5336",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (10 text layers)"
+    },
+    {
+      "nodeId": "I487:5079;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I487:5079;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5565",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5570",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5582",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5532",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5539",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5460",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5591",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5596",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5602",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5819",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5824",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "494:5830",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I487:5194;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "495:6830",
+      "rule": "unbound-color",
+      "message": "\"Search\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "487:5076",
+      "rule": "no-auto-layout",
+      "message": "\"community home\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5564",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5566",
+      "rule": "no-auto-layout",
+      "message": "\"Language\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5569",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5571",
+      "rule": "no-auto-layout",
+      "message": "\"Store mall directory\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5554",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5559",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5531",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5535",
+      "rule": "no-auto-layout",
+      "message": "\"Language\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5538",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5543",
+      "rule": "no-auto-layout",
+      "message": "\"Store mall directory\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8680",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8686",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8691",
+      "rule": "no-auto-layout",
+      "message": "\"Insert emoticon\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8697",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8705",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5590",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5592",
+      "rule": "no-auto-layout",
+      "message": "\"Language\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5595",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5597",
+      "rule": "no-auto-layout",
+      "message": "\"Store mall directory\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8712",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8718",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8723",
+      "rule": "no-auto-layout",
+      "message": "\"Insert emoticon\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8729",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8737",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5818",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5820",
+      "rule": "no-auto-layout",
+      "message": "\"Language\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5823",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "494:5825",
+      "rule": "no-auto-layout",
+      "message": "\"Store mall directory\" has no auto-layout"
+    },
+    {
+      "nodeId": "I487:5194;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I487:5194;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I487:5194;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I487:5194;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I487:5194;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "489:5265",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "495:6833",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "495:6361",
+      "rule": "unstyled-text",
+      "message": "\"Everyone is invited! The Steam discussions are for everyone, new and advanced user alike! Searching is key! Before you post a question, use the forum search feature to determine whether your topic has already been covered. Do not start flame wars! If someone has engaged in behavior that is detrimental to the discussion -- spamming, harassment, etc -- report the post and we'll take a look.\" has no text style"
+    },
+    {
+      "nodeId": "I495:5847;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (59 text layers)"
+    },
+    {
+      "nodeId": "I495:6263;84:780",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (12 text layers)"
+    },
+    {
+      "nodeId": "495:6361",
+      "rule": "missing-font",
+      "message": "Several fonts is not installed on this computer (1 text layer)"
+    },
+    {
+      "nodeId": "I495:5847;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I495:5847;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "495:6853",
+      "rule": "unbound-color",
+      "message": "\"Search\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I495:6060;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "495:5839",
+      "rule": "no-auto-layout",
+      "message": "\"discussions\" has no auto-layout"
+    },
+    {
+      "nodeId": "495:6061",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "495:6860",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I495:6060;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I495:6060;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I495:6060;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I495:6060;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I495:6060;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I495:6871;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (89 text layers)"
+    },
+    {
+      "nodeId": "801:10639",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (7 text layers)"
+    },
+    {
+      "nodeId": "803:11884",
+      "rule": "unbound-color",
+      "message": "\"image 51\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I495:6871;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I495:6871;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10748",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10753",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I801:10788;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10793",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10815",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10867",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10918",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I495:7084;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "495:6863",
+      "rule": "no-auto-layout",
+      "message": "\"game community hub\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10719",
+      "rule": "no-auto-layout",
+      "message": "\"Frame 24\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10727",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "801:10729",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "801:10731",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "801:10733",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "801:10735",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "801:10736",
+      "rule": "no-auto-layout",
+      "message": "\"Add\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10747",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10749",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10752",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10754",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "I801:10788;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10802",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10807",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10834",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10840",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10845",
+      "rule": "no-auto-layout",
+      "message": "\"Insert emoticon\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10851",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10859",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10886",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10892",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10897",
+      "rule": "no-auto-layout",
+      "message": "\"Insert emoticon\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10903",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10911",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "495:7085",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "495:7100",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I495:7084;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I495:7084;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I495:7084;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I495:7084;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I495:7084;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I503:7387;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (84 text layers)"
+    },
+    {
+      "nodeId": "503:7618",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (13 text layers)"
+    },
+    {
+      "nodeId": "I503:7387;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I503:7387;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "503:7463",
+      "rule": "unbound-color",
+      "message": "\"Search\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I799:9350;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "503:7385",
+      "rule": "no-auto-layout",
+      "message": "\"forum\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7716",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "503:7725",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "503:7727",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "503:7723",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "503:7729",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "503:7721",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "503:7731",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "503:7719",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "503:7733",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "503:7744",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "503:7747",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "503:7804",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7813",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7830",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7838",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7849",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7857",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7868",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7876",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7887",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7895",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7906",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7914",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7925",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7933",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7455",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "503:7470",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9350;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9350;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9350;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9350;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9350;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I504:7962;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (84 text layers)"
+    },
+    {
+      "nodeId": "504:7997",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (7 text layers)"
+    },
+    {
+      "nodeId": "I504:7962;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I504:7962;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "505:8437",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "505:8497",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "505:8519",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "505:8541",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "505:8563",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "504:8152",
+      "rule": "unbound-color",
+      "message": "\"Search\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I799:9426;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "504:7960",
+      "rule": "no-auto-layout",
+      "message": "\"discussion\" has no auto-layout"
+    },
+    {
+      "nodeId": "504:7964",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "504:7967",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "504:7970",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "504:7973",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:8449",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8462",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8506",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8528",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8550",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:8572",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "504:8144",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "504:8159",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9426;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9426;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9426;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9426;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9426;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I505:8937;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (101 text layers)"
+    },
+    {
+      "nodeId": "512:13274",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (13 text layers)"
+    },
+    {
+      "nodeId": "803:11883",
+      "rule": "unbound-color",
+      "message": "\"image 52\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I505:8937;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I505:8937;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "517:15175",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "517:15180",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I517:15196;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I505:9122;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "505:8934",
+      "rule": "no-auto-layout",
+      "message": "\"game community hub discussions\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:15174",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:15176",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:15179",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:15181",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:15196;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9571",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:9574",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:9577",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:9580",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:9583",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:9586",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:9589",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:9592",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:9595",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:9598",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:9601",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "505:9612",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9620",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9631",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9639",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9650",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9658",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9669",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9677",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9688",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9696",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9707",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9715",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9726",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9734",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9123",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9138",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I505:9122;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I505:9122;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I505:9122;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I505:9122;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I505:9122;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I505:9760;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (80 text layers)"
+    },
+    {
+      "nodeId": "505:9761",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (18 text layers)"
+    },
+    {
+      "nodeId": "I505:9760;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I505:9760;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "505:10145",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "505:10150",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I505:10156;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "505:9953",
+      "rule": "unbound-color",
+      "message": "\"Search\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I799:9502;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "505:9758",
+      "rule": "no-auto-layout",
+      "message": "\"game forum\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10144",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10146",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10149",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10151",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "I505:10156;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10371",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10379",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10390",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10398",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10409",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10417",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10438",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10446",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10457",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10465",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10476",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10484",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10514",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10522",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10533",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10541",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10552",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:10560",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9945",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "505:9960",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9502;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9502;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9502;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9502;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9502;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I509:10971;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (50 text layers)"
+    },
+    {
+      "nodeId": "509:11004",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (9 text layers)"
+    },
+    {
+      "nodeId": "I509:10971;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I509:10971;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "509:10980",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "509:10985",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I509:10997;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "509:11226",
+      "rule": "unbound-color",
+      "message": "\"Search\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I799:9578;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "509:10969",
+      "rule": "no-auto-layout",
+      "message": "\"workshop\" has no auto-layout"
+    },
+    {
+      "nodeId": "509:10979",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "509:10981",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "509:10984",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "509:10986",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "I509:10997;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:11493",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:11637",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:11661",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:11697",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:11721",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:11745",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "509:11218",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "509:11233",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9578;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9578;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9578;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9578;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9578;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I512:11947;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (122 text layers)"
+    },
+    {
+      "nodeId": "512:11951",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (11 text layers)"
+    },
+    {
+      "nodeId": "803:11882",
+      "rule": "unbound-color",
+      "message": "\"image 52\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I512:11947;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I512:11947;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "512:13616",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "512:13621",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I517:15165;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I512:12956;280:172",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I512:12957;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I512:12169;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "512:11944",
+      "rule": "no-auto-layout",
+      "message": "\"game community hub workshop\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:13615",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:13617",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:13620",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:13622",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:15165;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I512:12957;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:13782",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:13724",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:13747;280:350",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite border\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:13811",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:13835",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:13845;280:350",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite border\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:13877",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:13901",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:13911;280:350",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite border\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:13943",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:13967",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:13977;280:350",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite border\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:14009",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:14033",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:14043;280:350",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite border\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:12170",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "512:12185",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I512:12169;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I512:12169;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I512:12169;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I512:12169;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I512:12169;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:14060;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (71 text layers)"
+    },
+    {
+      "nodeId": "517:14065",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (8 text layers)"
+    },
+    {
+      "nodeId": "803:11881",
+      "rule": "unbound-color",
+      "message": "\"image 51\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I517:14060;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I517:14060;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "519:15540",
+      "rule": "unbound-color",
+      "message": "\"Frame 196\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "519:15567",
+      "rule": "unbound-color",
+      "message": "\"Frame 197\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "519:15573",
+      "rule": "unbound-color",
+      "message": "\"Frame 198\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "519:15579",
+      "rule": "unbound-color",
+      "message": "\"Frame 199\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "517:15050",
+      "rule": "unbound-color",
+      "message": "\"tag\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "517:15052",
+      "rule": "unbound-color",
+      "message": "\"tag\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "517:15054",
+      "rule": "unbound-color",
+      "message": "\"tag\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "517:15056",
+      "rule": "unbound-color",
+      "message": "\"tag\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "517:15063",
+      "rule": "unbound-color",
+      "message": "\"tag\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "517:15068",
+      "rule": "unbound-color",
+      "message": "\"tag\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "517:15073",
+      "rule": "unbound-color",
+      "message": "\"tag\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I517:14442;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "517:14057",
+      "rule": "no-auto-layout",
+      "message": "\"game community hub workshop 2\" has no auto-layout"
+    },
+    {
+      "nodeId": "I520:15593;280:350",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite border\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:14746",
+      "rule": "no-auto-layout",
+      "message": "\"Arrow forward ios\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:14755",
+      "rule": "no-auto-layout",
+      "message": "\"Arrow forward ios\" has no auto-layout"
+    },
+    {
+      "nodeId": "519:15344",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "519:15359",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "519:15372",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "519:15378",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:15050",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "517:15052",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "517:15054",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "517:15056",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "517:15063",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "517:15064",
+      "rule": "no-auto-layout",
+      "message": "\"Share\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:15068",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "517:15069",
+      "rule": "no-auto-layout",
+      "message": "\"Code\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:15073",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "517:15074",
+      "rule": "no-auto-layout",
+      "message": "\"Flag\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:14424",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "517:14439",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:14442;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:14442;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:14442;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:14442;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I517:14442;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I532:6680;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (109 text layers)"
+    },
+    {
+      "nodeId": "534:7543",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (15 text layers)"
+    },
+    {
+      "nodeId": "I532:6680;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I532:6680;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "532:6687",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "532:6692",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I532:6723;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "532:7107",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "532:7112",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I532:7131;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I532:7286;280:172",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I532:7287;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "532:6915",
+      "rule": "unbound-color",
+      "message": "\"Search\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I799:9654;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "532:6677",
+      "rule": "no-auto-layout",
+      "message": "\"market\" has no auto-layout"
+    },
+    {
+      "nodeId": "532:6686",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "532:6688",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "532:6691",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "532:6693",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "I532:6723;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "532:7106",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "532:7108",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "532:7111",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "532:7113",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "I532:7131;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I532:7287;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "532:6907",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "532:6922",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9654;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9654;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9654;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9654;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I799:9654;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I801:10170;426:4051",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (86 text layers)"
+    },
+    {
+      "nodeId": "801:10176",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (7 text layers)"
+    },
+    {
+      "nodeId": "I801:10170;426:4067",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I801:10170;426:4072",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10215",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10220",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I801:10231;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10236",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10258",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10310",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10361",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I801:10394;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "801:10167",
+      "rule": "no-auto-layout",
+      "message": "\"game community hub\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10193",
+      "rule": "no-auto-layout",
+      "message": "\"Frame 24\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10205",
+      "rule": "detached-instance",
+      "message": "\"tag\" looks like a detached component"
+    },
+    {
+      "nodeId": "801:10206",
+      "rule": "no-auto-layout",
+      "message": "\"Add\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10214",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10216",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10219",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10221",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "I801:10231;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10245",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10250",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10277",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10283",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10288",
+      "rule": "no-auto-layout",
+      "message": "\"Insert emoticon\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10294",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10302",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10329",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10335",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10340",
+      "rule": "no-auto-layout",
+      "message": "\"Insert emoticon\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10346",
+      "rule": "no-auto-layout",
+      "message": "\"Military tech\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10354",
+      "rule": "no-auto-layout",
+      "message": "\"Chat bubble\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10376",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "801:10391",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I801:10394;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I801:10394;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I801:10394;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I801:10394;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I801:10394;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    }
+  ],
+  "syncId": "20261208-175642-3a1b"
+}

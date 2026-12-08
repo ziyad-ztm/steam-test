@@ -1,0 +1,7020 @@
+{
+  "cacheVersion": 1,
+  "protocolVersion": 1,
+  "pluginVersion": "0.1.0",
+  "fileKey": "hbHeq76z6wYS9W9fmy4Ha7",
+  "fileName": "Steam Redesign (Community)",
+  "syncedAt": "2026-12-08T18:03:06.186Z",
+  "screens": [
+    {
+      "nodeId": "324:1652",
+      "slug": "library-home",
+      "name": "library home",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1080
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "375:4587",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:4590",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4593",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4578",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4581",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4584",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4596",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4599",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4602",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4605",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4608",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4611",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4614",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4617",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4620",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4623",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4626",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4629",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4632",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4635",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4638",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4641",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "335:1192",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2462",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2462",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2463",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2463",
+          "to": "360:4997",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2464",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2467",
+          "to": "727:39670",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2474",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2474",
+          "to": "727:40268",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2475",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2475",
+          "to": "727:41218",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2478",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2491",
+          "to": "363:5243",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2634",
+          "to": "375:2803",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2505",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2506",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I523:6604;302:1484",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I523:6604;302:1485",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I523:6604;302:1486",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I523:6604;302:1487",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I523:6604;302:1488",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I523:6604;302:1489",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I523:6604;302:1490",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I333:2988;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I333:2988;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I333:2988;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I333:2988;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I333:2988;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I333:2988;333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I333:2988;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I333:2988;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I333:2988;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I333:2988;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "244bfb998272812b",
+      "hash": "34341c5f12372b03"
+    },
+    {
+      "nodeId": "360:4997",
+      "slug": "library-collections",
+      "name": "library collections",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1080
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "743:43851",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "719:33149",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:33152",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:33155",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:33157",
+          "to": "368:14733",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I719:33157;368:14739",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33157;368:14742",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33157;368:14748",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33157;368:14751",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33157;368:14754",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33157;368:14757",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33157;368:14760",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33157;368:14763",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33157;743:44433",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "369:14890",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "369:14890",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "369:14891",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "369:14892",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "369:14902",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "369:14903",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2738",
+          "to": "368:13794",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2751",
+          "to": "375:2966",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "369:14933",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "369:14934",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "370:15517",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2265",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I713:7818;302:1484",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I713:7818;302:1485",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I713:7818;302:1486",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I713:7818;302:1487",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I713:7818;302:1488",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I713:7818;302:1489",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I713:7818;302:1490",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I360:5098;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I360:5098;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I360:5098;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I360:5098;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I360:5098;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I360:5098;333:2408",
+          "to": "360:4997",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I360:5098;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I360:5098;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I360:5098;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I360:5098;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "5fbd3fcbf7126586",
+      "hash": "ffa143d5f8e3464d"
+    },
+    {
+      "nodeId": "363:5243",
+      "slug": "library-home-grid-view",
+      "name": "library home grid view",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1080
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "375:4494",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4497",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4500",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4485",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4488",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4491",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4503",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4506",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4509",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4512",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4515",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4518",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4521",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4524",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4527",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4530",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4533",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4536",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4539",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4542",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4545",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4548",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13509",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13510",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13511",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13506",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13507",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13508",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13512",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13513",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13514",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13515",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13516",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:14534",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:14558",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:14582",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:14606",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:14630",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:14654",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "368:13505",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2555",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2555",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2556",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2556",
+          "to": "368:13794",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2557",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2567",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2568",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2686",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2699",
+          "to": "363:5243",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2712",
+          "to": "375:2803",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2598",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2599",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I363:5344;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I363:5344;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I363:5344;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I363:5344;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I363:5344;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I363:5344;333:2408",
+          "to": "363:5243",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I363:5344;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I363:5344;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I363:5344;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I363:5344;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "bfd0aa1ef722bdff",
+      "hash": "e170e88695d47358"
+    },
+    {
+      "nodeId": "368:13794",
+      "slug": "library-home-grid-view-2",
+      "name": "library home grid view",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1080
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "743:43865",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "743:43868",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "743:43871",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "743:43874",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2370",
+          "to": "368:14733",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:2370;368:14739",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I375:2370;368:14742",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I375:2370;368:14748",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I375:2370;368:14751",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I375:2370;368:14754",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I375:2370;368:14757",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I375:2370;368:14760",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I375:2370;368:14763",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I375:2370;743:44433",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2373",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "369:14996",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "369:14996",
+          "to": "363:5243",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "369:14997",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "369:14998",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "369:15008",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "369:15009",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2764",
+          "to": "360:4997",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2790",
+          "to": "375:2966",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "369:15039",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "369:15040",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "743:43912",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32804",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "370:15236",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "370:15237",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32127",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32128",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32130",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32131",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32132",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32133",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32134",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32135",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32129",
+          "to": "363:5955",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I368:13890;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I368:13890;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I368:13890;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I368:13890;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I368:13890;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I368:13890;333:2408",
+          "to": "368:13794",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I368:13890;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I368:13890;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I368:13890;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I368:13890;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "7b35d934f3190a64",
+      "hash": "143992e9f8674e21"
+    },
+    {
+      "nodeId": "375:2803",
+      "slug": "library-home-detail-view",
+      "name": "library home detail view",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1080
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "375:2822",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2825",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2828",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2813",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2816",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2819",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2831",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2834",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2837",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2840",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2843",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2846",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2849",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2852",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2855",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2858",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2861",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2864",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2867",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2870",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2873",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2876",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2907",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2907",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2908",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2908",
+          "to": "375:2966",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2909",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2919",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2920",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2923",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2936",
+          "to": "363:5243",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2963",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2964",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4241",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4292",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:33540",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:4459",
+          "to": "375:4454",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32883",
+          "to": "375:4454",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32879",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I375:2965;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:2965;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:2965;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:2965;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:2965;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:2965;333:2408",
+          "to": "375:2803",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:2965;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:2965;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:2965;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:2965;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "bad4166d3348e61f",
+      "hash": "2e70d1a0888380b3"
+    },
+    {
+      "nodeId": "375:2966",
+      "slug": "library-home-detail-view-2",
+      "name": "library home detail view",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1080
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "743:43893",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "743:43896",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "743:43899",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "743:43902",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:33065",
+          "to": "368:14733",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I719:33065;368:14739",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33065;368:14742",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33065;368:14748",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33065;368:14751",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33065;368:14754",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33065;368:14757",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33065;368:14760",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33065;368:14763",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I719:33065;743:44433",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2974",
+          "to": "84:788",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2979",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2979",
+          "to": "375:2803",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2980",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2981",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:2991",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2992",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:2995",
+          "to": "360:4997",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:3008",
+          "to": "368:13794",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "375:3035",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:3036",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "743:43959",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "743:44012",
+          "to": "375:4454",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "743:44008",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "375:5440",
+          "to": "375:4454",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "743:44122",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:32998",
+          "to": "375:4454",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:33234",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:33438",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "719:33486",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "743:44071",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I375:3071;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:3071;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:3071;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:3071;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:3071;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:3071;333:2408",
+          "to": "375:2966",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:3071;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:3071;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:3071;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I375:3071;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "dd837aa7e64d9bce",
+      "hash": "9069f82848c59fe4"
+    },
+    {
+      "nodeId": "727:39670",
+      "slug": "library-home-filters",
+      "name": "library home filters",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1080
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "727:39689",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:39692",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39695",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39680",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39683",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39686",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39698",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39701",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39704",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39707",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39710",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39713",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39716",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39719",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39722",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39725",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39728",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39731",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39734",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39737",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39740",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39743",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39748",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39814",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:39814",
+          "to": "727:39670",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:39815",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39815",
+          "to": "360:4997",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:39816",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39826",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:39827",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:39830",
+          "to": "727:39670",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:39843",
+          "to": "363:5243",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:39856",
+          "to": "375:2803",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:39870",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:39871",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:39873;302:1484",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:39873;302:1485",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:39873;302:1486",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:39873;302:1487",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:39873;302:1488",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:39873;302:1489",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:39873;302:1490",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40265",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:40142;727:39667",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:39950;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:39950;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:39950;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:39950;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:39950;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:39950;333:2408",
+          "to": "727:39670",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:39950;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:39950;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:39950;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:39950;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "9e59c58de26aac07",
+      "hash": "d3ded502bfe09e84"
+    },
+    {
+      "nodeId": "727:40268",
+      "slug": "library-home-recent-filter",
+      "name": "library home recent filter",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1080
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "727:40287",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:40281",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40284",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40329",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40290",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40293",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40296",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40299",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40302",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40326",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40332",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40320",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40335",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40338",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40341",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40305",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40308",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40311",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40314",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40317",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40278",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40323",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40346",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40412",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:40412",
+          "to": "727:40268",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:40413",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40413",
+          "to": "360:4997",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:40414",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40417",
+          "to": "727:39670",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:40424",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:40424",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:40425",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:40428",
+          "to": "727:40268",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:40441",
+          "to": "363:5243",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:40454",
+          "to": "375:2803",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:40468",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:40469",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:40471;302:1484",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:40471;302:1485",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:40471;302:1486",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:40471;302:1487",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:40471;302:1488",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:40471;302:1489",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:40471;302:1490",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:40548;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:40548;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:40548;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:40548;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:40548;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:40548;333:2408",
+          "to": "727:40268",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:40548;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:40548;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:40548;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:40548;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "cd36e5f74df9b438",
+      "hash": "0b41fa5dddde1d08"
+    },
+    {
+      "nodeId": "727:41218",
+      "slug": "library-home-ready-to-play-filter",
+      "name": "library home ready to play filter",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1080
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "727:41237",
+          "to": "280:225",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:41240",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41243",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41231",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41234",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41246",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41249",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41252",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41270",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41276",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41279",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41282",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41285",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41288",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41291",
+          "to": "280:225",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41296",
+          "to": "335:1186",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41362",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:41362",
+          "to": "727:41218",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:41363",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41363",
+          "to": "360:4997",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:41364",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41367",
+          "to": "727:39670",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:41374",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:41375",
+          "to": "346:3359",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:41375",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:41378",
+          "to": "727:41218",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:41391",
+          "to": "363:5243",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:41404",
+          "to": "375:2803",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "727:41418",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "727:41419",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "850:10373",
+          "to": "727:40268",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "850:10386",
+          "to": "363:5243",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "850:10399",
+          "to": "375:2803",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:41421;302:1484",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:41421;302:1485",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:41421;302:1486",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:41421;302:1487",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:41421;302:1488",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:41421;302:1489",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:41421;302:1490",
+          "to": "296:580",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "I727:41498;333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:41498;333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:41498;333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:41498;333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:41498;333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:41498;333:2408",
+          "to": "727:41218",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:41498;333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:41498;447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:41498;850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "I727:41498;333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "f4d84f0b7a4bd0b4",
+      "hash": "6848e73f5a14d1d5"
+    }
+  ],
+  "lint": [
+    {
+      "nodeId": "I375:4587;280:207",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (84 text layers)"
+    },
+    {
+      "nodeId": "I335:1192;335:1185",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (7 text layers)"
+    },
+    {
+      "nodeId": "375:4606",
+      "rule": "unbound-color",
+      "message": "\"image 94\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4609",
+      "rule": "unbound-color",
+      "message": "\"image 95\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "335:1087",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "340:1102",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "340:1123",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "340:1133",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15419",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15469",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15503",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15495",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15487",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15479",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I375:2466;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2468",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2474",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2475",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2478",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2491",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2634",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "523:6604",
+      "rule": "unbound-color",
+      "message": "\"sorting\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "523:6593",
+      "rule": "unbound-color",
+      "message": "\"Frame 134\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "713:7675",
+      "rule": "unbound-color",
+      "message": "\"Frame 136\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "523:6673",
+      "rule": "unbound-color",
+      "message": "\"Frame 135\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "523:6699",
+      "rule": "unbound-color",
+      "message": "\"Frame 136\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I333:2988;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "324:1652",
+      "rule": "no-auto-layout",
+      "message": "\"library home\" has no auto-layout"
+    },
+    {
+      "nodeId": "340:1100",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "340:1121",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "340:1131",
+      "rule": "no-auto-layout",
+      "message": "\"Cloud\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15417",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15468",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15507",
+      "rule": "no-auto-layout",
+      "message": "\"Sports esports\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15502",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15504",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15494",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15496",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15486",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15488",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15478",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15480",
+      "rule": "no-auto-layout",
+      "message": "\"Info\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2459",
+      "rule": "no-auto-layout",
+      "message": "\"library header\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2466;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2467",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2474;346:2575",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2479",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2482",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2488",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2492",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2495",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2499",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2635",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2638",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2642",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "523:6756",
+      "rule": "no-auto-layout",
+      "message": "\"Construction\" has no auto-layout"
+    },
+    {
+      "nodeId": "523:6787",
+      "rule": "no-auto-layout",
+      "message": "\"Construction\" has no auto-layout"
+    },
+    {
+      "nodeId": "I333:2988;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I333:2988;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I333:2988;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I333:2988;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I333:2988;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33142",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (69 text layers)"
+    },
+    {
+      "nodeId": "I370:15517;335:1185",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (7 text layers)"
+    },
+    {
+      "nodeId": "360:5073",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33141",
+      "rule": "unbound-color",
+      "message": "\"Frame 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33147",
+      "rule": "unbound-color",
+      "message": "\"image 94\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:33157;368:14765",
+      "rule": "unbound-color",
+      "message": "\"Frame 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:33157;368:14764",
+      "rule": "unbound-color",
+      "message": "\"image 94\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I369:14894;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "369:14896",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "369:14902",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "369:14903",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2725",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2738",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2751",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15522",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15529",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15536",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15544",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15551",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15560",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15565",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15570",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15575",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "713:7818",
+      "rule": "unbound-color",
+      "message": "\"sorting\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "713:7821",
+      "rule": "unbound-color",
+      "message": "\"Frame 134\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "713:7828",
+      "rule": "unbound-color",
+      "message": "\"Frame 136\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "713:7849",
+      "rule": "unbound-color",
+      "message": "\"Frame 135\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "713:7860",
+      "rule": "unbound-color",
+      "message": "\"Frame 136\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I360:5098;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "360:4997",
+      "rule": "no-auto-layout",
+      "message": "\"library collections\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33140",
+      "rule": "no-auto-layout",
+      "message": "\"Component 4\" has no auto-layout"
+    },
+    {
+      "nodeId": "369:14887",
+      "rule": "no-auto-layout",
+      "message": "\"library header\" has no auto-layout"
+    },
+    {
+      "nodeId": "I369:14894;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "369:14895",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "I369:14902;346:2575",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2726",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2729",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2735",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2739",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2742",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2746",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2752",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2755",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2759",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15520",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15527",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15534",
+      "rule": "no-auto-layout",
+      "message": "\"Cloud\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15542",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15550",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15552",
+      "rule": "no-auto-layout",
+      "message": "\"Sports esports\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15559",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15561",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15564",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15566",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15569",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15571",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15574",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15576",
+      "rule": "no-auto-layout",
+      "message": "\"Info\" has no auto-layout"
+    },
+    {
+      "nodeId": "713:7868",
+      "rule": "no-auto-layout",
+      "message": "\"Construction\" has no auto-layout"
+    },
+    {
+      "nodeId": "713:7884",
+      "rule": "no-auto-layout",
+      "message": "\"Construction\" has no auto-layout"
+    },
+    {
+      "nodeId": "I360:5098;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I360:5098;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I360:5098;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I360:5098;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I360:5098;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:4494;280:205",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (110 text layers)"
+    },
+    {
+      "nodeId": "375:2427",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (6 text layers)"
+    },
+    {
+      "nodeId": "375:4513",
+      "rule": "unbound-color",
+      "message": "\"image 94\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4516",
+      "rule": "unbound-color",
+      "message": "\"image 95\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13509;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13509;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13509;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13509;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13510;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13510;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13510;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13510;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13511;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13511;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13511;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13511;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13506;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13506;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13506;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13506;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13507;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13507;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13507;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13507;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13508;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13508;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13508;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13508;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13512;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13512;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13512;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13512;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13513;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13513;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13513;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13513;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13514;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13514;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13514;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13514;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13515;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13515;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13515;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13515;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13516;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13516;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13516;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13516;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14534;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14534;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14534;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14534;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14558;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14558;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14558;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14558;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14582;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14582;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14582;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14582;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14606;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14606;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14606;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14606;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14630;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14630;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14630;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14630;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14654;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14654;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14654;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:14654;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13505;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13505;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13505;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13505;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2429",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2561",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2567",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2568",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2686",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2699",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2712",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I363:5344;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "363:5243",
+      "rule": "no-auto-layout",
+      "message": "\"library home grid view\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13509;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13509;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13510;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13510;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13511;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13511;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13506;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13506;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13507;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13507;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13508;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13508;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13512;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13512;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13513;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13513;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13514;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13514;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13515;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13515;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13516;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13516;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14534;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14534;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14558;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14558;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14582;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14582;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14606;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14606;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14630;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14630;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14654;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:14654;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13505;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13505;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2428",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2430",
+      "rule": "no-auto-layout",
+      "message": "\"Filter list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2552",
+      "rule": "no-auto-layout",
+      "message": "\"library header\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2559;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2560",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2567;346:2575",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2687",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2690",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2696",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2700",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2703",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2707",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2713",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2716",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2720",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "I363:5344;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I363:5344;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I363:5344;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I363:5344;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I363:5344;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43858",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (80 text layers)"
+    },
+    {
+      "nodeId": "370:15223",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (7 text layers)"
+    },
+    {
+      "nodeId": "743:43857",
+      "rule": "unbound-color",
+      "message": "\"Frame 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:43863",
+      "rule": "unbound-color",
+      "message": "\"image 94\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I375:2370;368:14765",
+      "rule": "unbound-color",
+      "message": "\"Frame 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I375:2370;368:14764",
+      "rule": "unbound-color",
+      "message": "\"image 94\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "369:15002",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "369:15008",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "369:15009",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2764",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2777",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2790",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15221",
+      "rule": "unbound-color",
+      "message": "\"Frame 90\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15225",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I743:43912;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I743:43912;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I743:43912;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I743:43912;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32804;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32804;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32804;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32804;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I370:15236;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I370:15236;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I370:15236;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I370:15236;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I370:15237;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I370:15237;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I370:15237;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I370:15237;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15220",
+      "rule": "unbound-color",
+      "message": "\"Frame 89\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "370:15201",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32127;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32127;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32127;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32127;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32128;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32128;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32128;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32128;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32130;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32130;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32130;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32130;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32131;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32131;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32131;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32131;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32132;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32132;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32132;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32132;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32133;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32133;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32133;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32133;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32134;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32134;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32134;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32134;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32135;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32135;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32135;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32135;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32129;363:5986",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32129;363:5987",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32129;363:6004",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:32129;363:6010",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I368:13890;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "368:13794",
+      "rule": "no-auto-layout",
+      "message": "\"library home grid view\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43856",
+      "rule": "no-auto-layout",
+      "message": "\"Component 5\" has no auto-layout"
+    },
+    {
+      "nodeId": "369:14993",
+      "rule": "no-auto-layout",
+      "message": "\"library header\" has no auto-layout"
+    },
+    {
+      "nodeId": "I369:15000;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "369:15001",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "I369:15008;346:2575",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2765",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2768",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2774",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2778",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2781",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2785",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2791",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2794",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2798",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15224",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15226",
+      "rule": "no-auto-layout",
+      "message": "\"Filter list\" has no auto-layout"
+    },
+    {
+      "nodeId": "I743:43912;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I743:43912;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32804;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32804;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I370:15236;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I370:15236;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I370:15237;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I370:15237;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15200",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "370:15214",
+      "rule": "no-auto-layout",
+      "message": "\"Filter list\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32127;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32127;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32128;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32128;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32130;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32130;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32131;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32131;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32132;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32132;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32133;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32133;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32134;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32134;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32135;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32135;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32129;363:6002",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32129;363:6008",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13890;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13890;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13890;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13890;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I368:13890;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2822;280:205",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (104 text layers)"
+    },
+    {
+      "nodeId": "375:2898",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (18 text layers)"
+    },
+    {
+      "nodeId": "375:2841",
+      "rule": "unbound-color",
+      "message": "\"image 94\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2844",
+      "rule": "unbound-color",
+      "message": "\"image 95\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2900",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2913",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2919",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2920",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2923",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2936",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2949",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4240",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4245",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4252",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4259",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4267",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4275",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4280",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4291",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4296",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4303",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4310",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4318",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4326",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4331",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33539",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33544",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33551",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33558",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33566",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33574",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33579",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4087",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4092",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4099",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4106",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4114",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4122",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4127",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4138",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4143",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4150",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4157",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4165",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4173",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4178",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4189",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4194",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4201",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4208",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4216",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4224",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:4229",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I375:2965;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2803",
+      "rule": "no-auto-layout",
+      "message": "\"library home detail view\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2899",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2901",
+      "rule": "no-auto-layout",
+      "message": "\"Filter list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2904",
+      "rule": "no-auto-layout",
+      "message": "\"library header\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2911;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2912",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2919;346:2575",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2924",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2927",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2933",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2937",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2940",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2944",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2950",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2953",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2957",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4243",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4250",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4257",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4265",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4274",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4276",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4279",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4281",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4294",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4301",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4308",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4316",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4325",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4327",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4330",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4332",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33542",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33549",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33556",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33564",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33573",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33575",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33578",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33580",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:4459;375:4441",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4090",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4097",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4104",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4112",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4121",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4123",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4126",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4128",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32883;375:4441",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4141",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4148",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4155",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4163",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4172",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4174",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4177",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4179",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4192",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4199",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4206",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4214",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4223",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4225",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4228",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4230",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2965;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2965;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2965;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2965;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2965;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43886",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (121 text layers)"
+    },
+    {
+      "nodeId": "375:3039",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (27 text layers)"
+    },
+    {
+      "nodeId": "743:43885",
+      "rule": "unbound-color",
+      "message": "\"Frame 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:43891",
+      "rule": "unbound-color",
+      "message": "\"image 94\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:33065;368:14765",
+      "rule": "unbound-color",
+      "message": "\"Frame 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I719:33065;368:14764",
+      "rule": "unbound-color",
+      "message": "\"image 94\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2985",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2991",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2992",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2995",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:3008",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:3021",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:3037",
+      "rule": "unbound-color",
+      "message": "\"Frame 89\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:3041",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:43958",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:43963",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:43970",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:43977",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:43985",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:43993",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:43998",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5343",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5348",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5355",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5362",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5370",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5378",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5383",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5391",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5396",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5403",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5410",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5418",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5426",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5431",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5439",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5444",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5451",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5458",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5466",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5474",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5479",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5496",
+      "rule": "unbound-color",
+      "message": "\"Frame 90\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:5500",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44121",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44126",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44133",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44140",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44148",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44156",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44161",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:32997",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33002",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33009",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33016",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33024",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33032",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33037",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33233",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33238",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33245",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33252",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33260",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33268",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33273",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33437",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33442",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33449",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33456",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33464",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33472",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33477",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33485",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33490",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33497",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33504",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33512",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33520",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "719:33525",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44070",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 104\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44075",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44082",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44089",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44097",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44105",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "743:44110",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I375:3071;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "375:2966",
+      "rule": "no-auto-layout",
+      "message": "\"library home detail view\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43884",
+      "rule": "no-auto-layout",
+      "message": "\"Component 5\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2976",
+      "rule": "no-auto-layout",
+      "message": "\"library header\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2983;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2984",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:2991;346:2575",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2996",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:2999",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:3005",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:3009",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:3012",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:3016",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:3022",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:3025",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:3029",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:3040",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:3042",
+      "rule": "no-auto-layout",
+      "message": "\"Filter list\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43961",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43968",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43975",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43983",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43992",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43994",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43997",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:43999",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "I743:44012;375:4441",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5346",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5353",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5360",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5368",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5377",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5379",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5382",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5384",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5394",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5401",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5408",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5416",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5425",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5427",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5430",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5432",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:5440;375:4441",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5442",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5449",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5456",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5464",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5473",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5475",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5478",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5480",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5499",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:5501",
+      "rule": "no-auto-layout",
+      "message": "\"Filter list\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44124",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44131",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44138",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44146",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44155",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44157",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44160",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44162",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "I719:32998;375:4441",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33000",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33007",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33014",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33022",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33031",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33033",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33036",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33038",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33236",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33243",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33250",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33258",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33267",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33269",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33272",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33274",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33440",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33447",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33454",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33462",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33471",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33473",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33476",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33478",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33488",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33495",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33502",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33510",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33519",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33521",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33524",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "719:33526",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44073",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44080",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44087",
+      "rule": "no-auto-layout",
+      "message": "\"Insert drive file\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44095",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44104",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44106",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44109",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "743:44111",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:3071;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:3071;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:3071;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:3071;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I375:3071;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:39689;280:207",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (151 text layers)"
+    },
+    {
+      "nodeId": "I727:39748;335:1185",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (7 text layers)"
+    },
+    {
+      "nodeId": "727:39708",
+      "rule": "unbound-color",
+      "message": "\"image 94\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39711",
+      "rule": "unbound-color",
+      "message": "\"image 95\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39746",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39753",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39760",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39767",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39775",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39783",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39792",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39797",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39802",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39807",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I727:39818;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39820",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39826",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39827",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39830",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39843",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39856",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39873",
+      "rule": "unbound-color",
+      "message": "\"sorting\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39876",
+      "rule": "unbound-color",
+      "message": "\"Frame 134\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39883",
+      "rule": "unbound-color",
+      "message": "\"Frame 136\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39904",
+      "rule": "unbound-color",
+      "message": "\"Frame 135\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39915",
+      "rule": "unbound-color",
+      "message": "\"Frame 136\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40265",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 135\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I727:40142;727:39569;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I727:40142;727:39634;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I727:40142;727:41779",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I727:39950;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:39670",
+      "rule": "no-auto-layout",
+      "message": "\"library home filters\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39751",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39758",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39765",
+      "rule": "no-auto-layout",
+      "message": "\"Cloud\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39773",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39782",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39784",
+      "rule": "no-auto-layout",
+      "message": "\"Sports esports\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39791",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39793",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39796",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39798",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39801",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39803",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39806",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39808",
+      "rule": "no-auto-layout",
+      "message": "\"Info\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39811",
+      "rule": "no-auto-layout",
+      "message": "\"library header\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:39818;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39819",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:39826;346:2575",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39831",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39834",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39840",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39844",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39847",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39851",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39857",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39860",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39864",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39923",
+      "rule": "no-auto-layout",
+      "message": "\"Construction\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39939",
+      "rule": "no-auto-layout",
+      "message": "\"Construction\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:40142;727:39569;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:40142;727:39634;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:40142;727:41778",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:39950;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:39950;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:39950;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:39950;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:39950;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40740",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (87 text layers)"
+    },
+    {
+      "nodeId": "I727:40346;335:1185",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (7 text layers)"
+    },
+    {
+      "nodeId": "727:40306",
+      "rule": "unbound-color",
+      "message": "\"image 94\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40309",
+      "rule": "unbound-color",
+      "message": "\"image 95\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40344",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40351",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40358",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40365",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40373",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40381",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40390",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40395",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40400",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40405",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I727:40416;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40418",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40424",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40425",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40428",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40441",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40454",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40471",
+      "rule": "unbound-color",
+      "message": "\"sorting\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40474",
+      "rule": "unbound-color",
+      "message": "\"Frame 134\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40481",
+      "rule": "unbound-color",
+      "message": "\"Frame 136\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40502",
+      "rule": "unbound-color",
+      "message": "\"Frame 135\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40513",
+      "rule": "unbound-color",
+      "message": "\"Frame 136\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I727:40548;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:40268",
+      "rule": "no-auto-layout",
+      "message": "\"library home recent filter\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40349",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40356",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40363",
+      "rule": "no-auto-layout",
+      "message": "\"Cloud\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40371",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40380",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40382",
+      "rule": "no-auto-layout",
+      "message": "\"Sports esports\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40389",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40391",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40394",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40396",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40399",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40401",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40404",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40406",
+      "rule": "no-auto-layout",
+      "message": "\"Info\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40409",
+      "rule": "no-auto-layout",
+      "message": "\"library header\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:40416;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40417",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:40424;346:2575",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40429",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40432",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40438",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40442",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40445",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40449",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40455",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40458",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40462",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40521",
+      "rule": "no-auto-layout",
+      "message": "\"Construction\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:40537",
+      "rule": "no-auto-layout",
+      "message": "\"Construction\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:40548;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:40548;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:40548;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:40548;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:40548;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:41237;280:207",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (71 text layers)"
+    },
+    {
+      "nodeId": "I727:41296;335:1185",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (7 text layers)"
+    },
+    {
+      "nodeId": "727:41294",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 97\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41301",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41308",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41315",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41323",
+      "rule": "unbound-color",
+      "message": "\"Vector\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41331",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41340",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41345",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41350",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41355",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I727:41366;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41368",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41374",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41375",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41378",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41391",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41404",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "850:10373",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "850:10386",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "850:10399",
+      "rule": "unbound-color",
+      "message": "\"icon select\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41421",
+      "rule": "unbound-color",
+      "message": "\"sorting\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41424",
+      "rule": "unbound-color",
+      "message": "\"Frame 134\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41431",
+      "rule": "unbound-color",
+      "message": "\"Frame 136\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41452",
+      "rule": "unbound-color",
+      "message": "\"Frame 135\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41463",
+      "rule": "unbound-color",
+      "message": "\"Frame 136\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I727:41498;333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41218",
+      "rule": "no-auto-layout",
+      "message": "\"library home ready to play filter\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41299",
+      "rule": "no-auto-layout",
+      "message": "\"Date range\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41306",
+      "rule": "no-auto-layout",
+      "message": "\"Timelapse\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41313",
+      "rule": "no-auto-layout",
+      "message": "\"Cloud\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41321",
+      "rule": "no-auto-layout",
+      "message": "\"Stars\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41330",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41332",
+      "rule": "no-auto-layout",
+      "message": "\"Sports esports\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41339",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41341",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41344",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41346",
+      "rule": "no-auto-layout",
+      "message": "\"Star border\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41349",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41351",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41354",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41356",
+      "rule": "no-auto-layout",
+      "message": "\"Info\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41359",
+      "rule": "no-auto-layout",
+      "message": "\"library header\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:41366;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41367",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:41374;346:2575",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41379",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41382",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41388",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41392",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41395",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41399",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41405",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41408",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41412",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "850:10374",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "850:10377",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "850:10383",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "850:10387",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "850:10390",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "850:10394",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "850:10400",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "850:10403",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "850:10407",
+      "rule": "no-auto-layout",
+      "message": "\"Access time\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41471",
+      "rule": "no-auto-layout",
+      "message": "\"Construction\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41487",
+      "rule": "no-auto-layout",
+      "message": "\"Construction\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:41498;333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:41498;333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:41498;333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:41498;447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:41498;850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    }
+  ],
+  "syncId": "20261208-180039-b036"
+}

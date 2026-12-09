@@ -1,0 +1,317 @@
+{
+  "cacheVersion": 1,
+  "protocolVersion": 1,
+  "pluginVersion": "0.1.0",
+  "fileKey": "hbHeq76z6wYS9W9fmy4Ha7",
+  "fileName": "Steam Redesign (Community)",
+  "syncedAt": "2026-12-09T11:55:48.337Z",
+  "screens": [
+    {
+      "nodeId": "302:1092",
+      "slug": "header",
+      "name": "header",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 57
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "302:977",
+          "to": "82:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "302:977",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "302:978",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "302:978",
+          "to": "660:10019",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "302:979",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "302:979",
+          "to": "306:2010",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "302:980",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "302:980",
+          "to": "317:1001",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "400:12370",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "302:981",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "302:982",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "302:1002",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "302:1002",
+          "to": "300:321",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "302:1003",
+          "to": "360:4975",
+          "trigger": "ON_HOVER"
+        },
+        {
+          "from": "302:1003",
+          "to": "835:10477",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "973ab7a9028f0663",
+      "hash": "f19a926c4ca73cc5"
+    },
+    {
+      "nodeId": "333:2433",
+      "slug": "client",
+      "name": "client",
+      "page": "UI",
+      "size": {
+        "w": 1920,
+        "h": 1080
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "333:2405",
+          "to": "18:296",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "333:2405",
+          "to": "426:3487",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "333:2406",
+          "to": "487:5076",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "333:2407",
+          "to": "18:895",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "333:2407",
+          "to": "435:7035",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "333:2408",
+          "to": "18:848",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "333:2408",
+          "to": "324:1652",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "333:2409",
+          "to": "375:5665",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "447:7373",
+          "to": "447:3851",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "850:10413",
+          "to": "766:10169",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "333:2393",
+          "to": "447:9113",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "f17626525bd1d7a4",
+      "hash": "b2dcf0e55e35c32f"
+    },
+    {
+      "nodeId": "727:39669",
+      "slug": "filters",
+      "name": "filters",
+      "page": "UI",
+      "size": {
+        "w": 876,
+        "h": 602.0001220703125
+      },
+      "mode": {
+        "Variable collection": "Mode 1"
+      },
+      "scroll": "none",
+      "links": [
+        {
+          "from": "727:39667",
+          "to": "84:792",
+          "trigger": "ON_HOVER"
+        }
+      ],
+      "render": "238595ddead92f0d",
+      "hash": "2f7c9eda295a1e8a"
+    }
+  ],
+  "lint": [
+    {
+      "nodeId": "I302:977;82:341",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (10 text layers)"
+    },
+    {
+      "nodeId": "I302:985;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "400:11856",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "302:1092",
+      "rule": "no-auto-layout",
+      "message": "\"header\" has no auto-layout"
+    },
+    {
+      "nodeId": "I302:985;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "400:11855",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "400:11857",
+      "rule": "no-auto-layout",
+      "message": "\"Settings\" has no auto-layout"
+    },
+    {
+      "nodeId": "475:4731",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (6 text layers)"
+    },
+    {
+      "nodeId": "I333:2405;18:271",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (5 text layers)"
+    },
+    {
+      "nodeId": "I333:2393;18:1017",
+      "rule": "unbound-color",
+      "message": "\"Sprite-0003 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "333:2433",
+      "rule": "no-auto-layout",
+      "message": "\"client\" has no auto-layout"
+    },
+    {
+      "nodeId": "333:2384",
+      "rule": "no-auto-layout",
+      "message": "\"Minimize\" has no auto-layout"
+    },
+    {
+      "nodeId": "333:2387",
+      "rule": "no-auto-layout",
+      "message": "\"Content copy\" has no auto-layout"
+    },
+    {
+      "nodeId": "333:2390",
+      "rule": "no-auto-layout",
+      "message": "\"Close\" has no auto-layout"
+    },
+    {
+      "nodeId": "I447:7373;447:3842",
+      "rule": "no-auto-layout",
+      "message": "\"People\" has no auto-layout"
+    },
+    {
+      "nodeId": "I850:10413;766:10298",
+      "rule": "no-auto-layout",
+      "message": "\"Notifications\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:39533",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (67 text layers)"
+    },
+    {
+      "nodeId": "I727:39569;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I727:39634;280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "727:41779",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "I727:39569;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "I727:39634;280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "727:41778",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    }
+  ],
+  "syncId": "20261209-115536-9faf"
+}

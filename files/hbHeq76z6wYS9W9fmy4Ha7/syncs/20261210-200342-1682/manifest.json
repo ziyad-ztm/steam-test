@@ -1,0 +1,47 @@
+{
+  "cacheVersion": 1,
+  "protocolVersion": 2,
+  "pluginVersion": "0.1.0",
+  "fileKey": "hbHeq76z6wYS9W9fmy4Ha7",
+  "fileName": "Steam Redesign (Community)",
+  "syncedAt": "2026-12-10T20:03:46.918Z",
+  "screens": [],
+  "fileNotes": [
+    {
+      "text": "Start App\nLibrary\nStore\nQuick Launch\nBrowse\nPlay\nBrowse\nDiscover new game\nSearch\nAdd to wishlist\nAdd to cart\nBuy Page\nDownload\n[Game page]",
+      "frameId": "72:78",
+      "source": "note",
+      "title": "user flow ideal"
+    },
+    {
+      "text": "Start App\nClose News Popup\nClose Updates Popup\nLibrary\nStore\nFeatured games\nRecommendations\nBrowse / Search\nDiscovery Queue\nWishlist\nAdd to cart\nBuy\nGame cards\nGame list\nRight side\nLeft side\nDownload\nPlay\nGame page\n*scroll scroll*\n*scroll scroll*\n*scroll*\n*scroll*\n*click*\n*click*\n[Game page]",
+      "frameId": "75:129",
+      "source": "note",
+      "title": "user flow current"
+    },
+    {
+      "text": "S\nStore\nCommunity\nProfile\nLibrary\nDownloads\nHelp\nFriends\nNotifications\nAccount\nView\nHome\nDiscussions\nWorkshop\nMarket\nBroadcasts\nBrowse\nDiscover\nWishlist\nCart\nNews\nPoints Shop\nGift Cards\nStats\nProfile\nFriends & Groups\nInventory\nBadges\nHome\nCollections\nGame Seevers\nActivate a Product\nAdd a Non-Steam Game\nSupport\nPrivacy Policy\nLegal Info\nSubscriber Agreement\nSystem Info\nAbout Steam\nFriends List\nAdd a Friend\nStatus\nChat\nActivity\nAccount Details\nWallet\nSettings\nClient Updates\nGo Offline\nChange Account\nSign out\nExit\nBig Picture Mode\nSmall Mode",
+      "frameId": "847:9927",
+      "source": "note",
+      "title": "site map"
+    }
+  ],
+  "lint": [
+    {
+      "nodeId": "72:78",
+      "rule": "drawn-tokens",
+      "message": "\"user flow ideal\": colours here are drawn, not variables; theme check cannot match them by name"
+    },
+    {
+      "nodeId": "75:129",
+      "rule": "drawn-tokens",
+      "message": "\"user flow current\": colours here are drawn, not variables; theme check cannot match them by name"
+    },
+    {
+      "nodeId": "847:9927",
+      "rule": "drawn-tokens",
+      "message": "\"site map\": colours here are drawn, not variables; theme check cannot match them by name"
+    }
+  ],
+  "syncId": "20261210-200342-1682"
+}

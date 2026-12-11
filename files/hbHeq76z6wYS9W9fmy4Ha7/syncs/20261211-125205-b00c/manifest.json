@@ -1,0 +1,495 @@
+{
+  "cacheVersion": 1,
+  "protocolVersion": 2,
+  "pluginVersion": "0.1.0",
+  "fileKey": "hbHeq76z6wYS9W9fmy4Ha7",
+  "fileName": "Steam Redesign (Community)",
+  "syncedAt": "2026-12-11T12:52:27.480Z",
+  "screens": [],
+  "components": [
+    {
+      "nodeId": "18:248",
+      "name": "Menu items",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "18:273",
+      "name": "menu dropdown",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "82:322",
+      "name": "menu",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "84:787",
+      "name": "secondary button",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "84:791",
+      "name": "primary button",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "280:57",
+      "name": "Search",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "280:203",
+      "name": "tag",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "280:345",
+      "name": "wishlist",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "289:270",
+      "name": "reviews",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "296:579",
+      "name": "sort filter",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "302:1745",
+      "name": "wishlist page",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "324:1431",
+      "name": "tertiary button",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "335:1183",
+      "name": "Play button",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "375:4453",
+      "name": "install button",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "379:8204",
+      "name": "pause button",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "400:13118",
+      "name": "tertiary button 2",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "426:4355",
+      "name": "main-cta",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "426:4419",
+      "name": "price",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "457:12113",
+      "name": "sorting",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "477:7301",
+      "name": "toggle",
+      "page": "Style Guide"
+    },
+    {
+      "nodeId": "757:10005",
+      "name": "Check box",
+      "page": "Style Guide"
+    }
+  ],
+  "assets": [
+    {
+      "nodeId": "280:175",
+      "name": "icon box"
+    }
+  ],
+  "lint": [
+    {
+      "nodeId": "18:226",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (2 text layers)"
+    },
+    {
+      "nodeId": "I18:252;18:226",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (9 text layers)"
+    },
+    {
+      "nodeId": "82:314",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (3 text layers)"
+    },
+    {
+      "nodeId": "84:780",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (2 text layers)"
+    },
+    {
+      "nodeId": "84:781",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (2 text layers)"
+    },
+    {
+      "nodeId": "280:53",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (1 text layer)"
+    },
+    {
+      "nodeId": "280:52",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 70\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "280:57",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "280:54",
+      "rule": "no-auto-layout",
+      "message": "\"Search\" has no auto-layout"
+    },
+    {
+      "nodeId": "280:181",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (8 text layers)"
+    },
+    {
+      "nodeId": "465:4755",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (3 text layers)"
+    },
+    {
+      "nodeId": "280:350",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite border\" has no auto-layout"
+    },
+    {
+      "nodeId": "280:354",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite border\" has no auto-layout"
+    },
+    {
+      "nodeId": "280:364",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite\" has no auto-layout"
+    },
+    {
+      "nodeId": "289:232",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (18 text layers)"
+    },
+    {
+      "nodeId": "289:241",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=90\" has no auto-layout"
+    },
+    {
+      "nodeId": "289:271",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=80\" has no auto-layout"
+    },
+    {
+      "nodeId": "289:285",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=70\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:785",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=60\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:805",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=50\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:833",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=30\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:847",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=20\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:861",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=10\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:819",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=40\" has no auto-layout"
+    },
+    {
+      "nodeId": "289:233",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "289:238",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "430:6667",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "289:282",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "430:6670",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "289:296",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "430:6658",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:796",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "430:6655",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:816",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "430:6664",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:844",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "430:6649",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:858",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "430:6661",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:872",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "430:6652",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "312:830",
+      "rule": "no-auto-layout",
+      "message": "\"Thumb up alt\" has no auto-layout"
+    },
+    {
+      "nodeId": "296:577",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (3 text layers)"
+    },
+    {
+      "nodeId": "302:1747",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite border\" has no auto-layout"
+    },
+    {
+      "nodeId": "302:1751",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite border\" has no auto-layout"
+    },
+    {
+      "nodeId": "302:1755",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite\" has no auto-layout"
+    },
+    {
+      "nodeId": "302:1762",
+      "rule": "no-auto-layout",
+      "message": "\"Favorite\" has no auto-layout"
+    },
+    {
+      "nodeId": "324:1429",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (2 text layers)"
+    },
+    {
+      "nodeId": "335:1185",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (2 text layers)"
+    },
+    {
+      "nodeId": "375:4451",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (2 text layers)"
+    },
+    {
+      "nodeId": "375:4441",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "375:4455",
+      "rule": "no-auto-layout",
+      "message": "\"Download\" has no auto-layout"
+    },
+    {
+      "nodeId": "379:8200",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (2 text layers)"
+    },
+    {
+      "nodeId": "757:9503",
+      "rule": "no-auto-layout",
+      "message": "\"Delete\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:9558",
+      "rule": "no-auto-layout",
+      "message": "\"Delete\" has no auto-layout"
+    },
+    {
+      "nodeId": "400:13120",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (2 text layers)"
+    },
+    {
+      "nodeId": "426:4365",
+      "rule": "unstyled-text",
+      "message": "\"-34%\" has no text style"
+    },
+    {
+      "nodeId": "426:4374",
+      "rule": "unstyled-text",
+      "message": "\"-34%\" has no text style"
+    },
+    {
+      "nodeId": "426:4351",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (7 text layers)"
+    },
+    {
+      "nodeId": "I426:4352;84:781",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (4 text layers)"
+    },
+    {
+      "nodeId": "426:4434",
+      "rule": "unstyled-text",
+      "message": "\"-34%\" has no text style"
+    },
+    {
+      "nodeId": "426:4404",
+      "rule": "missing-font",
+      "message": "Motiva Sans Bold is not installed on this computer (4 text layers)"
+    },
+    {
+      "nodeId": "302:1504",
+      "rule": "missing-font",
+      "message": "Motiva Sans Regular is not installed on this computer (10 text layers)"
+    },
+    {
+      "nodeId": "302:1500",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "302:1495",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 86\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "302:1499",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "302:1501",
+      "rule": "no-auto-layout",
+      "message": "\"View list\" has no auto-layout"
+    },
+    {
+      "nodeId": "302:1494",
+      "rule": "no-auto-layout",
+      "message": "\"icon box\" has no auto-layout"
+    },
+    {
+      "nodeId": "302:1496",
+      "rule": "no-auto-layout",
+      "message": "\"View module\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7300",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=on\" has no auto-layout"
+    },
+    {
+      "nodeId": "477:7319",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=off\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:10004",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=Default\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:10006",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=hover\" has no auto-layout"
+    },
+    {
+      "nodeId": "757:10009",
+      "rule": "no-auto-layout",
+      "message": "\"Property 1=Variant3\" has no auto-layout"
+    }
+  ],
+  "syncId": "20261211-125205-b00c"
+}

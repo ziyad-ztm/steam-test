@@ -1,0 +1,1 @@
+{"variants":[{"nodes":{"1058:9044":{"reactions":[{"action":{"type":"NODE","destinationId":"84:792","navigation":"CHANGE_TO","transition":null,"resetVideoPosition":false},"actions":[{"type":"NODE","destinationId":"84:792","navigation":"CHANGE_TO","transition":null,"resetVideoPosition":false}],"trigger":{"type":"ON_HOVER"}}]}}},{"nodes":{}}]}

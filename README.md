@@ -17,6 +17,9 @@ To build from them, in an app's repo:
 
 | Name | Size | Published | Render |
 | --- | --- | --- | --- |
+| [`R1 overlay`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=1060-8731) | 300x200 | 2026-12-19 | [picture](files/hbHeq76z6wYS9W9fmy4Ha7/assets/bfe833d841b686e2.png) |
+| [`R1 target`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=1060-8730) | 390x844 | 2026-12-19 | [picture](files/hbHeq76z6wYS9W9fmy4Ha7/assets/2f1745fe8ecc8669.png) |
+| [`R1 test`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=1060-8729) | 390x844 | 2026-12-19 | [picture](files/hbHeq76z6wYS9W9fmy4Ha7/assets/6dd4b4c8b3b083f9.png) |
 | [`browse`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=660-10019) | 1920x2650 | 2026-12-19 | [picture](files/hbHeq76z6wYS9W9fmy4Ha7/assets/f163aaf73440cf2c.png) |
 | [`cart`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=397-11087) | 1920x2096 | 2026-12-19 | [picture](files/hbHeq76z6wYS9W9fmy4Ha7/assets/7de641fa0f4f437a.png) |
 | [`client`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=333-2433) | 1920x1080 | 2026-12-19 | [picture](files/hbHeq76z6wYS9W9fmy4Ha7/assets/f17626525bd1d7a4.png) |
@@ -66,6 +69,7 @@ To build from them, in an app's repo:
 | [`Group 136`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=634-15231) | 2026-12-19 |
 | [`Menu items`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=18-248) | 2026-12-19 |
 | [`Play button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=335-1183) | 2026-12-19 |
+| [`R1 variants`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=1060-8760) | 2026-12-19 |
 | [`Search`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=280-57) | 2026-12-19 |
 | [`account`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=18-1282) | 2026-12-19 |
 | [`download status`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=383-10134) | 2026-12-19 |

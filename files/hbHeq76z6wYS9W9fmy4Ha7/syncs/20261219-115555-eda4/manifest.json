@@ -1,0 +1,236 @@
+{
+  "cacheVersion": 1,
+  "protocolVersion": 3,
+  "pluginVersion": "0.1.0",
+  "fileKey": "hbHeq76z6wYS9W9fmy4Ha7",
+  "fileName": "Steam Redesign (Community)",
+  "syncedAt": "2026-12-19T11:55:57.719Z",
+  "screens": [
+    {
+      "nodeId": "1060:8729",
+      "slug": "r1-test",
+      "name": "R1 test",
+      "page": "UI",
+      "size": {
+        "w": 390,
+        "h": 844
+      },
+      "mode": {},
+      "scroll": "none",
+      "links": [
+        {
+          "from": "1060:8745",
+          "to": "1060:8730",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "1060:8746",
+          "to": "1060:8730",
+          "trigger": "ON_CLICK"
+        },
+        {
+          "from": "1060:8747",
+          "to": "1060:8731",
+          "trigger": "ON_CLICK"
+        }
+      ],
+      "render": "6dd4b4c8b3b083f9",
+      "hash": "4bfd68ab8977ffe6"
+    },
+    {
+      "nodeId": "1060:8730",
+      "slug": "r1-target",
+      "name": "R1 target",
+      "page": "UI",
+      "size": {
+        "w": 390,
+        "h": 844
+      },
+      "mode": {},
+      "scroll": "none",
+      "links": [],
+      "render": "2f1745fe8ecc8669",
+      "hash": "55df72ef7280f904"
+    },
+    {
+      "nodeId": "1060:8731",
+      "slug": "r1-overlay",
+      "name": "R1 overlay",
+      "page": "UI",
+      "size": {
+        "w": 300,
+        "h": 200
+      },
+      "mode": {},
+      "scroll": "none",
+      "links": [],
+      "render": "bfe833d841b686e2",
+      "hash": "21f78172d5a91663"
+    }
+  ],
+  "components": [
+    {
+      "nodeId": "1060:8760",
+      "name": "R1 variants",
+      "page": "UI"
+    }
+  ],
+  "lint": [
+    {
+      "nodeId": "1060:8748",
+      "rule": "empty-link",
+      "message": "\"empty click\" has a click with no destination"
+    },
+    {
+      "nodeId": "1060:8752",
+      "rule": "unstyled-text",
+      "message": "\"mailto link\" has no text style"
+    },
+    {
+      "nodeId": "1060:8753",
+      "rule": "unstyled-text",
+      "message": "\"javascript link\" has no text style"
+    },
+    {
+      "nodeId": "1060:8754",
+      "rule": "unstyled-text",
+      "message": "\"no scheme link\" has no text style"
+    },
+    {
+      "nodeId": "1060:8755",
+      "rule": "unstyled-text",
+      "message": "\"frame link\" has no text style"
+    },
+    {
+      "nodeId": "I1060:8761;1060:8757",
+      "rule": "unstyled-text",
+      "message": "\"Shadow\" has no text style"
+    },
+    {
+      "nodeId": "1060:8729",
+      "rule": "unbound-color",
+      "message": "\"R1 test\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8734",
+      "rule": "unbound-color",
+      "message": "\"stripe 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8735",
+      "rule": "unbound-color",
+      "message": "\"stripe 2\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8736",
+      "rule": "unbound-color",
+      "message": "\"stripe 3\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8737",
+      "rule": "unbound-color",
+      "message": "\"stripe 4\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8738",
+      "rule": "unbound-color",
+      "message": "\"stripe 5\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8739",
+      "rule": "unbound-color",
+      "message": "\"stripe 6\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8740",
+      "rule": "unbound-color",
+      "message": "\"stripe 7\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8741",
+      "rule": "unbound-color",
+      "message": "\"stripe 8\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8742",
+      "rule": "unbound-color",
+      "message": "\"progressive layer blur\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8743",
+      "rule": "unbound-color",
+      "message": "\"progressive background blur\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8744",
+      "rule": "unbound-color",
+      "message": "\"normal blur\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8745",
+      "rule": "unbound-color",
+      "message": "\"bezier click\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8746",
+      "rule": "unbound-color",
+      "message": "\"spring click\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8747",
+      "rule": "unbound-color",
+      "message": "\"overlay click\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8748",
+      "rule": "unbound-color",
+      "message": "\"empty click\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8761",
+      "rule": "unbound-color",
+      "message": "\"R1 variants\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8729",
+      "rule": "no-auto-layout",
+      "message": "\"R1 test\" has no auto-layout"
+    },
+    {
+      "nodeId": "1060:8732",
+      "rule": "unstyled-text",
+      "message": "\"Target\" has no text style"
+    },
+    {
+      "nodeId": "1060:8730",
+      "rule": "unbound-color",
+      "message": "\"R1 target\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8733",
+      "rule": "unstyled-text",
+      "message": "\"Overlay\" has no text style"
+    },
+    {
+      "nodeId": "1060:8731",
+      "rule": "unbound-color",
+      "message": "\"R1 overlay\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1060:8757",
+      "rule": "unstyled-text",
+      "message": "\"Shadow\" has no text style"
+    },
+    {
+      "nodeId": "1060:8759",
+      "rule": "unstyled-text",
+      "message": "\"Text only\" has no text style"
+    },
+    {
+      "nodeId": "1060:8756",
+      "rule": "unbound-color",
+      "message": "\"Kind=Shadow\" uses a colour not bound to a variable or style"
+    }
+  ],
+  "syncId": "20261219-115555-eda4"
+}

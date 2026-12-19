@@ -1,0 +1,1 @@
+[{"id":"1060:8760","name":"R1 variants","properties":{"Kind":{"type":"VARIANT","defaultValue":"Shadow","variantOptions":["Shadow","Text only"]}},"variants":["Kind=Shadow","Kind=Text only"]}]

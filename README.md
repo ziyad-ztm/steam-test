@@ -61,40 +61,40 @@ To build from them, in an app's repo:
 
 | Name | Published |
 | --- | --- |
-| [`Check box`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=757-10005) | 2026-12-11 |
+| [`Check box`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=757-10005) | 2026-12-19 |
 | [`Component 3`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=368-14735) | 2026-12-19 |
 | [`Group 136`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=634-15231) | 2026-12-19 |
-| [`Menu items`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=18-248) | 2026-12-11 |
-| [`Play button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=335-1183) | 2026-12-11 |
-| [`Search`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=280-57) | 2026-12-11 |
+| [`Menu items`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=18-248) | 2026-12-19 |
+| [`Play button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=335-1183) | 2026-12-19 |
+| [`Search`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=280-57) | 2026-12-19 |
 | [`account`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=18-1282) | 2026-12-19 |
 | [`download status`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=383-10134) | 2026-12-19 |
 | [`footer`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=460-15647) | 2026-12-19 |
 | [`friends`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=447-3850) | 2026-12-19 |
 | [`game card`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=363-5954) | 2026-12-19 |
-| [`install button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=375-4453) | 2026-12-11 |
-| [`main-cta`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=426-4355) | 2026-12-11 |
-| [`menu`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=82-322) | 2026-12-11 |
-| [`menu dropdown`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=18-273) | 2026-12-11 |
+| [`install button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=375-4453) | 2026-12-19 |
+| [`main-cta`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=426-4355) | 2026-12-19 |
+| [`menu`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=82-322) | 2026-12-19 |
+| [`menu dropdown`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=18-273) | 2026-12-19 |
 | [`notifications`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=766-10159) | 2026-12-19 |
-| [`pause button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=379-8204) | 2026-12-11 |
-| [`price`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=426-4419) | 2026-12-11 |
-| [`primary button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=84-791) | 2026-12-11 |
+| [`pause button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=379-8204) | 2026-12-19 |
+| [`price`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=426-4419) | 2026-12-19 |
+| [`primary button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=84-791) | 2026-12-19 |
 | [`profile sections`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=457-12472) | 2026-12-19 |
-| [`reviews`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=289-270) | 2026-12-11 |
-| [`secondary button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=84-787) | 2026-12-11 |
-| [`sort filter`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=296-579) | 2026-12-11 |
-| [`sorting`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=457-12113) | 2026-12-11 |
+| [`reviews`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=289-270) | 2026-12-19 |
+| [`secondary button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=84-787) | 2026-12-19 |
+| [`sort filter`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=296-579) | 2026-12-19 |
+| [`sorting`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=457-12113) | 2026-12-19 |
 | [`store menu`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=18-295) | 2026-12-19 |
 | [`store menu`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=18-798) | 2026-12-19 |
 | [`store menu`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=18-847) | 2026-12-19 |
 | [`store menu`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=18-894) | 2026-12-19 |
-| [`tag`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=280-203) | 2026-12-11 |
-| [`tertiary button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=324-1431) | 2026-12-11 |
-| [`tertiary button 2`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=400-13118) | 2026-12-11 |
-| [`toggle`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=477-7301) | 2026-12-11 |
-| [`wishlist`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=280-345) | 2026-12-11 |
-| [`wishlist page`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=302-1745) | 2026-12-11 |
+| [`tag`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=280-203) | 2026-12-19 |
+| [`tertiary button`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=324-1431) | 2026-12-19 |
+| [`tertiary button 2`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=400-13118) | 2026-12-19 |
+| [`toggle`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=477-7301) | 2026-12-19 |
+| [`wishlist`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=280-345) | 2026-12-19 |
+| [`wishlist page`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=302-1745) | 2026-12-19 |
 
 ### Assets
 
@@ -105,7 +105,7 @@ To build from them, in an app's repo:
 | [`friend2`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=722-33590) | 2026-12-19 |
 | [`friend3`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=722-33591) | 2026-12-19 |
 | [`friend4`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=722-33588) | 2026-12-19 |
-| [`icon box`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=280-175) | 2026-12-11 |
+| [`icon box`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=280-175) | 2026-12-19 |
 | [`icon select`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=346-2628) | 2026-12-19 |
 
 ### Notes for the whole file

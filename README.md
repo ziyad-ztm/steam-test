@@ -17,6 +17,7 @@ To build from them, in an app's repo:
 
 | Name | Size | Published | Render |
 | --- | --- | --- | --- |
+| [`R1 other screen`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=1060-8764) | 390x844 | 2026-12-19 | [picture](files/hbHeq76z6wYS9W9fmy4Ha7/assets/d60ec61fb4b95db7.png) |
 | [`R1 overlay`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=1060-8731) | 300x200 | 2026-12-19 | [picture](files/hbHeq76z6wYS9W9fmy4Ha7/assets/bfe833d841b686e2.png) |
 | [`R1 target`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=1060-8730) | 390x844 | 2026-12-19 | [picture](files/hbHeq76z6wYS9W9fmy4Ha7/assets/2f1745fe8ecc8669.png) |
 | [`R1 test`](https://www.figma.com/design/hbHeq76z6wYS9W9fmy4Ha7/x?node-id=1060-8729) | 390x844 | 2026-12-19 | [picture](files/hbHeq76z6wYS9W9fmy4Ha7/assets/6dd4b4c8b3b083f9.png) |

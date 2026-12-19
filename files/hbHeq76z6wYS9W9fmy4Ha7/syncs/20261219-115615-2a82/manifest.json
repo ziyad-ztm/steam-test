@@ -1,0 +1,38 @@
+{
+  "cacheVersion": 1,
+  "protocolVersion": 3,
+  "pluginVersion": "0.1.0",
+  "fileKey": "hbHeq76z6wYS9W9fmy4Ha7",
+  "fileName": "Steam Redesign (Community)",
+  "syncedAt": "2026-12-19T11:56:15.713Z",
+  "screens": [
+    {
+      "nodeId": "1060:8764",
+      "slug": "r1-other-screen",
+      "name": "R1 other screen",
+      "page": "R1 other page",
+      "size": {
+        "w": 390,
+        "h": 844
+      },
+      "mode": {},
+      "scroll": "none",
+      "links": [],
+      "render": "d60ec61fb4b95db7",
+      "hash": "cb8c50c32009c42a"
+    }
+  ],
+  "lint": [
+    {
+      "nodeId": "1060:8765",
+      "rule": "unstyled-text",
+      "message": "\"Flow starts here\" has no text style"
+    },
+    {
+      "nodeId": "1060:8764",
+      "rule": "unbound-color",
+      "message": "\"R1 other screen\" uses a colour not bound to a variable or style"
+    }
+  ],
+  "syncId": "20261219-115615-2a82"
+}

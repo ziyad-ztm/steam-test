@@ -1,0 +1,48 @@
+{
+  "cacheVersion": 1,
+  "protocolVersion": 3,
+  "pluginVersion": "0.1.0",
+  "fileKey": "hbHeq76z6wYS9W9fmy4Ha7",
+  "fileName": "Steam Redesign (Community)",
+  "syncedAt": "2026-12-22T15:17:44.827Z",
+  "screens": [
+    {
+      "nodeId": "1070:2",
+      "slug": "r6-first-on-top",
+      "name": "R6 first on top",
+      "page": "R1 other page",
+      "size": {
+        "w": 217,
+        "h": 152
+      },
+      "mode": {},
+      "scroll": "none",
+      "links": [],
+      "render": "3070b4c0a48b71ca",
+      "hash": "1dd779b897adcf15"
+    }
+  ],
+  "lint": [
+    {
+      "nodeId": "1070:2",
+      "rule": "unbound-color",
+      "message": "\"R6 first on top\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1070:3",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 1\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1070:4",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 2\" uses a colour not bound to a variable or style"
+    },
+    {
+      "nodeId": "1070:5",
+      "rule": "unbound-color",
+      "message": "\"Rectangle 3\" uses a colour not bound to a variable or style"
+    }
+  ],
+  "syncId": "20261222-151744-282d"
+}
